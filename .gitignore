@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Python virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Model cache (large files)
+models_cache/
+
+# Database, uploads, and exports
+*.db
+uploads/
+exports/
+
+# Frontend build output
+frontend/dist/
+
